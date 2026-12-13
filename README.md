@@ -1,0 +1,65 @@
+# Arcade cabinet with Raspberry Pi 5 and Recalbox
+
+> 📖 **Full article with step-by-step explanations (in Italian):**  
+> **[Cabinato arcade con Raspberry Pi 5 e Recalbox - www.emgi.it](https://www.emgi.it/2026/12/13/cabinato-arcade-raspberry-pi-5-recalbox/)**
+>
+> More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
+
+![Arcade cabinet with Raspberry Pi 5 and Recalbox](images/cover.png)
+
+A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Raspberry Pi 5** running Recalbox (compatible with Recalbox), a 17.3" monitor, 2×50 W audio, **WS2812B LED lights** driven by an Arduino Uno and a **clean power on/off button** handled by an ESP32. All control panels, trims and edge profiles are **3D printed**. The cabinet sits on a base unit with wheels and the two parts come apart with two toggle latches.
+
+## What's in this repository
+
+| Folder | What it contains |
+|---|---|
+| [`docs/`](docs/) | 4 assembly guides as HTML pages (in Italian, with a picture for every step) and 4 wiring diagrams |
+| [`stl/`](stl/) | All printed parts, in 4 folders; `_xN` in the name = how many to print |
+| [`sketch/`](sketch/) | `Neopixel_Arcade` (Arduino Uno, 4×50 WS2812B, 29 light effects) and `recalbox_power` (ESP32 + PC817: power, reset, web page, MQTT/Home Assistant, OTA) |
+
+## What it does
+
+- **2 players**: 8-way joystick, 4 action buttons, L1 on the front, START and SELECT (coin) each, plus a central **HOTKEY** button
+- **Raspberry Pi 5 with Recalbox**: arcade, consoles and home computers in one menu
+- **2×50 W amplifier** and two 160 mm speakers in the head
+- **4 WS2812B strips** in the marquee with 29 random light effects
+- **2 front USB ports** for USB controllers (also with analog sticks) or phone charging
+- **Ethernet or WiFi**: Ethernet is faster to copy games and music
+- **Clean shutdown with the button**: Recalbox runs from a microSD card and cutting power while it writes can corrupt it; the ESP32 presses the Pi 5 power pads (J2) through an optocoupler, so a short press powers on or shuts down cleanly, a 6 s press forces it off
+
+## Button mapping
+
+| Button | Encoder input | Recalbox |
+|---|---|---|
+| Lower row left / right | 2 / 1 | B / A |
+| Upper row left / right | 4 / 3 | Y / X |
+| Front button | 5 | L1 |
+| Service 1 / 2 | 9 / 10 | SELECT / START |
+| Central button (P1 only) | 12 | HOTKEY |
+
+HOTKEY + START quits the game, HOTKEY + B opens the RetroArch menu, HOTKEY + Y / X saves / loads.
+
+Last modified: 13/12/2026
+
+## Getting started
+
+1. Cut the 23 pine boards (1000×400×18) and 5 battens (40×20×2000) following `docs/guida_1_legno.html`, glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Spray-paint the outside black (outdoors).
+2. Print the parts in `stl/` (colors and settings in `docs/guida_2_pezzi_stampati.html`; bumpers in TPU).
+3. Mount the components and wire everything with guides 3 and 4.
+4. For `recalbox_power`, copy `secrets.example.h` to `secrets.h` and fill in your data (never publish `secrets.h`).
+5. Install Recalbox: see the [Recalbox article (in Italian)](https://www.emgi.it/2026/10/04/recalbox-raspberry-pi-guida-installazione-scraper-retroachievements/).
+
+💡 **You don't need to know how to program: ask Claude.** Attach the sketches to a chat with Claude and ask for help to configure, compile and upload them, one step at a time.
+
+Want a home-made controller for the front USB ports? See the [USB controller with Raspberry Pico (in Italian)](https://www.emgi.it/2026/10/20/controller-usb-raspberry-pico-recalbox-stampato-3d/).
+
+## License
+
+- Code: [MIT](LICENSE)
+- 3D models, diagrams, guides and images: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Recalbox, Raspberry Pi and Arduino are trademarks of their owners; this project is only compatible with them.
+
+---
+
+**Author:** Massimiliano Sandrin - **[eMGi.it](https://www.emgi.it)** · Questions and comments below the article on the website.
