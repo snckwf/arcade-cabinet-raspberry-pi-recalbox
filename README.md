@@ -7,7 +7,7 @@
 
 ![Arcade cabinet with Raspberry Pi 5 and Recalbox](images/cover.png)
 
-A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Raspberry Pi 5** running Recalbox (compatible with Recalbox), a 17.3" monitor, 2×50 W audio, **WS2812B LED lights** driven by an Arduino Uno and a **clean power on/off button** handled by an ESP32. All control panels, trims and edge profiles are **3D printed**. The cabinet sits on a base unit with wheels and the two parts come apart with two toggle latches.
+A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Raspberry Pi 5** running Recalbox (compatible with Recalbox), a 17.3" monitor, 2×50 W audio, **WS2812B LED lights** driven by an Arduino Uno and a **clean power on/off button** (optionally controlled by an ESP32 from your phone and Home Assistant). All control panels, trims and edge profiles are **3D printed**. The cabinet sits on a base unit with wheels and the two parts come apart with two toggle latches.
 
 ## What's in this repository
 
@@ -15,7 +15,7 @@ A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Rasp
 |---|---|
 | [`docs/`](docs/) | 4 assembly guides as HTML pages (in Italian, with a picture for every step) and 4 wiring diagrams |
 | [`stl/`](stl/) | All printed parts, in 4 folders; `_xN` in the name = how many to print |
-| [`sketch/`](sketch/) | `Neopixel_Arcade` (Arduino Uno, 4×50 WS2812B, 29 light effects) and `recalbox_power` (ESP32 + PC817: power, reset, web page, MQTT/Home Assistant, OTA) |
+| [`sketch/`](sketch/) | `Neopixel_Arcade` (Arduino Uno, 4×50 WS2812B, 29 light effects) and the **optional** `recalbox_power` (ESP32 + PC817: power, reset, web page, MQTT/Home Assistant, OTA) |
 
 ## What it does
 
@@ -25,7 +25,8 @@ A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Rasp
 - **4 WS2812B strips** in the marquee with 29 random light effects
 - **2 front USB ports** for USB controllers (also with analog sticks) or phone charging
 - **Ethernet or WiFi**: Ethernet is faster to copy games and music
-- **Clean shutdown with the button**: Recalbox runs from a microSD card and cutting power while it writes can corrupt it; the ESP32 presses the Pi 5 power pads (J2) through an optocoupler, so a short press powers on or shuts down cleanly, a 6 s press forces it off
+- **Clean shutdown with the button**: Recalbox runs from a microSD card and cutting power while it writes can corrupt it. The button is wired to the Pi 5 power header (J2): a short press powers on or shuts down cleanly, a 6 s press forces it off
+- **Optional ESP32**: presses J2 through a PC817 optocoupler and reads the Pi state, so you can also power the cabinet on and off from a web page, your phone or Home Assistant (MQTT). The cabinet works fine without it
 
 ## What you can play
 
@@ -61,7 +62,7 @@ Last modified: 14/12/2026
 1. Cut the 21 pine boards (1000×400×18) and 5 battens (40×20×2000) following [guide 1](https://www.emgi.it/wp-content/uploads/2026/12/cabinato-arcade-guida-1-legno.html) (`docs/guida_1_legno.html`), glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Spray-paint the outside black (outdoors).
 2. Print the parts in `stl/` (colors and settings in `docs/guida_2_pezzi_stampati.html`; bumpers in TPU).
 3. Mount the components and wire everything with guides 3 and 4.
-4. For `recalbox_power`, copy `secrets.example.h` to `secrets.h` and fill in your data (never publish `secrets.h`).
+4. Only if you add the optional ESP32: for `recalbox_power`, copy `secrets.example.h` to `secrets.h` and fill in your data (never publish `secrets.h`).
 5. Install Recalbox: see the [Recalbox article (in Italian)](https://www.emgi.it/2026/10/04/recalbox-raspberry-pi-guida-installazione-scraper-retroachievements/).
 
 💡 **You don't need to know how to program: ask Claude.** Attach the sketches to a chat with Claude and ask for help to configure, compile and upload them, one step at a time.
