@@ -39,7 +39,7 @@ A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Rasp
 
 HOTKEY + START quits the game, HOTKEY + B opens the RetroArch menu, HOTKEY + Y / X saves / loads.
 
-Last modified: 13/12/2026
+Last modified: 14/12/2026
 
 ## Getting started
 
