@@ -27,6 +27,21 @@ A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Rasp
 - **Ethernet or WiFi**: Ethernet is faster to copy games and music
 - **Clean shutdown with the button**: Recalbox runs from a microSD card and cutting power while it writes can corrupt it; the ESP32 presses the Pi 5 power pads (J2) through an optocoupler, so a short press powers on or shuts down cleanly, a 6 s press forces it off
 
+## What you can play
+
+Recalbox brings many emulators into one menu. On a cabinet like this the best ones are **MAME and FinalBurn Neo** (the old coin-op games from bars and arcades), **Neo Geo**, 8/16-bit consoles (NES, SNES, Master System, Mega Drive, PC Engine), PlayStation and Saturn (use a USB controller in the front ports for analog sticks) and home computers (C64, Amiga, ZX Spectrum). ROMs are not included: use only games you own. Joystick, controller and audio setup are explained in the [Recalbox article (in Italian)](https://www.emgi.it/2026/10/04/recalbox-raspberry-pi-guida-installazione-scraper-retroachievements/).
+
+## Where to buy the electronics
+
+- **Amazon**: higher prices, fast delivery.
+- **AliExpress**: much lower prices (joysticks, buttons, LED strips, LM2596, ESP32, amplifier), long delivery; EU warehouses or bundle deals avoid customs duties.
+
+Rough total: 600-800 EUR, about 190 EUR of it for the wood.
+
+## Raspberry Pi 5 case
+
+Use an **aluminium case** that works as a heatsink: inside the cabinet the Pi 5 gets little fresh air. The printed `porta_raspberry_con_ventola` holder (with a 40 mm fan) fits my case; if yours is different, measure it with a caliper and redesign the holder, for example in FreeCAD with help from Claude. Edge profiles are **glued** with black silicone, held with masking tape while it cures.
+
 ## Button mapping
 
 | Button | Encoder input | Recalbox |
@@ -43,7 +58,7 @@ Last modified: 14/12/2026
 
 ## Getting started
 
-1. Cut the 21 pine boards (1000×400×18) and 5 battens (40×20×2000) following `docs/guida_1_legno.html`, glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Spray-paint the outside black (outdoors).
+1. Cut the 21 pine boards (1000×400×18) and 5 battens (40×20×2000) following [guide 1](https://www.emgi.it/wp-content/uploads/2026/12/cabinato-arcade-guida-1-legno.html) (`docs/guida_1_legno.html`), glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Spray-paint the outside black (outdoors).
 2. Print the parts in `stl/` (colors and settings in `docs/guida_2_pezzi_stampati.html`; bumpers in TPU).
 3. Mount the components and wire everything with guides 3 and 4.
 4. For `recalbox_power`, copy `secrets.example.h` to `secrets.h` and fill in your data (never publish `secrets.h`).
