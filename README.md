@@ -59,7 +59,7 @@ Last modified: 15/12/2026
 
 ## Getting started
 
-1. Cut the 21 pine boards (1000×400×18) and 5 battens (40×20×2000) following [guide 1](https://www.emgi.it/wp-content/uploads/2026/12/cabinato-arcade-guida-1-legno.html) (`docs/guida_1_legno.html`), glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Where two boards meet only edge to edge (cabinet sides, floor, roof, base top), reinforce the joint from the inside with 150 mm batten offcuts screwed from the batten into the wood (16 in total, from the leftover battens). Spray-paint the outside black (outdoors).
+1. Cut the 21 pine boards (1000×400×18) and 5 battens (40×20×2000) following [guide 1](https://www.emgi.it/wp-content/uploads/2026/12/cabinato-arcade-guida-1-legno.html) (`docs/guida_1_legno.html`), glue with black silicone and screw with 3.5×35 countersunk screws, always pre-drilling 3 mm. Where two boards meet only edge to edge (cabinet base/wedge/side, floor, roof, base top), reinforce the joint from the inside with 150 mm batten offcuts screwed from the batten into the wood (10 in total: 6 from the leftover battens, 4 from a sixth batten; shown in guide 1). Spray-paint the outside black (outdoors).
 2. Print the parts in `stl/` (colors and settings in `docs/guida_2_pezzi_stampati.html`; bumpers in TPU).
 3. Mount the components and wire everything with guides 3 and 4.
 4. Only if you add the optional ESP32: for `recalbox_power`, copy `secrets.example.h` to `secrets.h` and fill in your data (never publish `secrets.h`).
