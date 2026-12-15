@@ -7,7 +7,7 @@
 
 ![Arcade cabinet with Raspberry Pi 5 and Recalbox](images/cover.png)
 
-A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Raspberry Pi 5** running Recalbox (compatible with Recalbox), a 17.3" monitor, 2×50 W audio, **WS2812B LED lights** driven by an Arduino Uno and a **clean power on/off button** (optionally controlled by an ESP32 from your phone and Home Assistant). All control panels, trims and edge profiles are **3D printed**. The cabinet sits on a base unit with wheels and the two parts come apart with two toggle latches.
+A **two-player upright arcade cabinet** made of 18 mm pine boards, with a **Raspberry Pi 5** running Recalbox (compatible with Recalbox), a 17.3" monitor, 2×50 W audio, **WS2812B LED lights** driven by an Arduino Uno and a **clean power on/off button** (optionally controlled by an ESP32 from your phone and Home Assistant). All control panels, trims and edge profiles are **3D printed**. The cabinet sits on a base unit with wheels and the two parts come apart with two toggle latches. The base unit holds **no electronics**: a removable shelf splits it into an upper storage space for controllers and cables and a lower compartment to keep anything out of sight. All electronics, power supplies included, sit inside the cabinet.
 
 ## What's in this repository
 
@@ -55,7 +55,7 @@ Use an **aluminium case** that works as a heatsink: inside the cabinet the Pi 5 
 
 HOTKEY + START quits the game, HOTKEY + B opens the RetroArch menu, HOTKEY + Y / X saves / loads.
 
-Last modified: 14/12/2026
+Last modified: 15/12/2026
 
 ## Getting started
 
