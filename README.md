@@ -6,17 +6,19 @@ Two-player upright arcade cabinet in pine wood with a **Raspberry Pi 5** running
 
 ## 📖 [Read the full article on eMGi.it](https://www.emgi.it/en/2026/12/13/arcade-cabinet-raspberry-pi-5-recalbox/)
 
-Parts list, costs, wiring, assembly, code and settings are all explained there.
+Parts list, costs, wiring, 3D parts, assembly and settings are all explained there.
 
 ## 📦 Download
 
-**[arcade-cabinet-raspberry-pi-complete-project.zip](https://github.com/snckwf/arcade-cabinet-raspberry-pi-recalbox/raw/main/arcade-cabinet-raspberry-pi-complete-project.zip)** (6.0 MB): the sketches, all the STL files, the four illustrated guides and the wiring diagrams.
+**[arcade-cabinet-raspberry-pi-electronics.zip](https://github.com/snckwf/arcade-cabinet-raspberry-pi-recalbox/raw/main/arcade-cabinet-raspberry-pi-electronics.zip)** (1.0 MB): the sketches for the marquee lights and the power button, the wiring diagrams and the illustrated wiring guide.
+
+The 3D parts, the assembly guide and the complete project are [in the article](https://www.emgi.it/en/2026/12/13/arcade-cabinet-raspberry-pi-5-recalbox/).
 
 **Hardware:** Raspberry Pi 5, 17.3" monitor, 2 joysticks with USB encoders, 2×50 W amplifier, Arduino Uno, WS2812B strips, optional ESP32.
 
 ## License
 
-Code: [MIT](LICENSE) · 3D models, guides, diagrams and images: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+Code: [MIT](LICENSE) · guides, diagrams and images: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Recalbox, Raspberry Pi and Arduino are trademarks of their owners; this project is only compatible with them.
 
